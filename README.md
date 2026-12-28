@@ -34,14 +34,15 @@ npm run dev
 For a production build:
 
 ```sh
+npm test
 npm run build
 npm run preview
 ```
 
-Dependencies were added to `package.json` only; no install or command was run while preparing this update. The app uses system fonts and local CSS artwork, with no remote assets.
+The catalog contract tests use Node's built-in test runner. No dependencies were installed. The app uses system fonts and local CSS artwork, with no remote assets.
 
 ## Still to verify
 
 - Compare the page, interactions, and visual details with the official course brief, Figma, and evaluation rubric.
-- Install dependencies and run the Vite build, then manually test mobile layouts, cart totals/removal/duplicate handling, toast announcements, and the checkout-clears-cart demo behavior.
+- Run the Vite build, then manually test mobile layouts, period-aware cart subtotals/removal/duplicate handling, toast announcements, and the checkout-clears-cart demo behavior.
 - Confirm React-Toastify styling and keyboard/screen-reader behavior in the target browsers.

@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import products from "./data/products.json";
+import { productIconGlyphs, productTagTypes } from "./data/productMetadata.js";
 
 const money = (amount) =>
   new Intl.NumberFormat("en-US", {
@@ -11,24 +12,20 @@ const money = (amount) =>
   }).format(amount);
 
 function ProductIcon({ name }) {
-  const icons = {
-    pen: "✦",
-    grid: "▦",
-    image: "◈",
-    flow: "⤴",
-    resume: "▤",
-    social: "◎",
-  };
+  const glyph = productIconGlyphs[name] ?? "✦";
+  const iconName = Object.hasOwn(productIconGlyphs, name) ? name : "pen";
 
-  return <span className={`product-icon product-icon--${name}`} aria-hidden="true">{icons[name]}</span>;
+  return <span className={`product-icon product-icon--${iconName}`} aria-hidden="true">{glyph}</span>;
 }
 
 function ProductCard({ product, inCart, onBuy }) {
+  const tagType = productTagTypes.includes(product.tagType) ? product.tagType : "purple";
+
   return (
     <article className="product-card">
       <div className="product-card__top">
         <ProductIcon name={product.icon} />
-        <span className={`product-tag product-tag--${product.tagType}`}>{product.tag}</span>
+        <span className={`product-tag product-tag--${tagType}`}>{product.tag}</span>
       </div>
       <h3>{product.name}</h3>
       <p className="product-card__description">{product.description}</p>
