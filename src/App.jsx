@@ -55,6 +55,7 @@ function ProductCard({ product, inCart, onBuy }) {
 function App() {
   const [cart, setCart] = useState([]);
   const [activeView, setActiveView] = useState("products");
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
 
   const totals = cart.reduce(
     (result, product) => {
@@ -116,7 +117,27 @@ function App() {
               <span>Cart</span><span className="cart-count" aria-live="polite">{cart.length}</span>
             </button>
             <a className="button button--nav" href="#marketplace">Explore tools <span aria-hidden="true">↗</span></a>
+            <button
+              className="mobile-nav-toggle"
+              type="button"
+              aria-expanded={mobileNavOpen}
+              aria-controls="mobile-navigation"
+              onClick={() => setMobileNavOpen((open) => !open)}
+            >
+              <span>{mobileNavOpen ? "Close" : "Menu"}</span>
+              <span className="mobile-nav-toggle__icon" aria-hidden="true">{mobileNavOpen ? "×" : "☰"}</span>
+            </button>
           </div>
+        </nav>
+        <nav
+          className="mobile-nav-panel"
+          id="mobile-navigation"
+          aria-label="Mobile navigation"
+          hidden={!mobileNavOpen}
+        >
+          <a href="#marketplace" onClick={() => setMobileNavOpen(false)}>Marketplace</a>
+          <a href="#how-it-works" onClick={() => setMobileNavOpen(false)}>How it works</a>
+          <a href="#pricing" onClick={() => setMobileNavOpen(false)}>Pricing</a>
         </nav>
       </header>
 
