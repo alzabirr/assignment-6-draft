@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ai-writing-pro",
+    "name": "AI Writing Pro",
+    "description": "A smart writing companion for clear copy, outlines, and fresh ideas.",
+    "price": 29,
+    "period": "month",
+    "tag": "AI & Writing",
+    "tagType": "purple",
+    "features": ["Writing prompts", "Idea outlines", "Tone suggestions"],
+    "icon": "pen"
+  },
+  {
+    "id": "design-templates-pack",
+    "name": "Design Templates Pack",
+    "description": "A flexible set of polished layouts for your next creative project.",
+    "price": 49,
+    "period": "one-time",
+    "tag": "Design",
+    "tagType": "pink",
+    "features": ["Editable layouts", "Social templates", "Brand-ready files"],
+    "icon": "grid"
+  },
+  {
+    "id": "premium-stock-assets",
+    "name": "Premium Stock Assets",
+    "description": "A curated library of visual assets for projects that need a little lift.",
+    "price": 19,
+    "period": "month",
+    "tag": "Creative",
+    "tagType": "blue",
+    "features": ["Photo library", "Design elements", "New assets added"],
+    "icon": "image"
+  },
+  {
+    "id": "automation-toolkit",
+    "name": "Automation Toolkit",
+    "description": "Reusable workflows to take repetitive steps off your plate.",
+    "price": 79,
+    "period": "month",
+    "tag": "Productivity",
+    "tagType": "orange",
+    "features": ["Workflow recipes", "Time-saving templates", "Setup guide"],
+    "icon": "flow"
+  },
+  {
+    "id": "resume-builder-pro",
+    "name": "Resume Builder Pro",
+    "description": "A straightforward toolkit for presenting your experience with confidence.",
+    "price": 15,
+    "period": "one-time",
+    "tag": "Career",
+    "tagType": "green",
+    "features": ["Resume layouts", "Cover letter guide", "Export-ready files"],
+    "icon": "resume"
+  },
+  {
+    "id": "social-media-content-kit",
+    "name": "Social Media Content Kit",
+    "description": "Plan a consistent social presence with ready-to-customize content.",
+    "price": 39,
+    "period": "one-time",
+    "tag": "Marketing",
+    "tagType": "pink",
+    "features": ["Post templates", "Content prompts", "Planning calendar"],
+    "icon": "social"
+  }
+]
