@@ -85,7 +85,7 @@ function App() {
     if (cart.length === 0) return;
     setCart([]);
     setActiveView("products");
-    toast.success("Demo checkout complete. Your cart was cleared; no payment was processed.");
+    toast.info("Demo cart cleared. No order or payment was created.");
   }
 
   return (
