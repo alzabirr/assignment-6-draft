@@ -56,7 +56,17 @@ function App() {
   const [cart, setCart] = useState([]);
   const [activeView, setActiveView] = useState("products");
 
-  const total = cart.reduce((sum, product) => sum + product.price, 0);
+  const totals = cart.reduce(
+    (result, product) => {
+      if (product.period === "month") {
+        result.monthly += product.price;
+      } else {
+        result.oneTime += product.price;
+      }
+      return result;
+    },
+    { monthly: 0, oneTime: 0 },
+  );
 
   function addToCart(product) {
     if (cart.some((item) => item.id === product.id)) {
@@ -220,9 +230,10 @@ function App() {
                 </div>
                 <aside className="cart-summary" aria-labelledby="cart-summary-title">
                   <h3 id="cart-summary-title">Order summary</h3>
-                  <div><span>Products ({cart.length})</span><span>{money(total)}</span></div>
-                  <div><span>Estimated total</span><strong>{money(total)}</strong></div>
-                  <p>Demo only. Continuing clears your cart; no payment is taken.</p>
+                  <div><span>Products ({cart.length})</span><span>{cart.length}</span></div>
+                  <div><span>One-time subtotal</span><strong>{money(totals.oneTime)}</strong></div>
+                  <div><span>Monthly recurring</span><strong>{money(totals.monthly)} / month</strong></div>
+                  <p>Draft price estimates; monthly and one-time amounts are shown separately. No payment is taken.</p>
                   <button className="button button--primary cart-summary__checkout" type="button" onClick={completeDemoCheckout}>
                     Proceed to checkout <span aria-hidden="true">↗</span>
                   </button>

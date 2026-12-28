@@ -6,7 +6,7 @@ This is a local concept draft for Programming Hero B13 Assignment 6. Third-party
 
 - Responsive DigiTools landing page with navigation, banner, illustrative stats, product marketplace, steps, pricing, purple call-to-action, and footer
 - Six products loaded from `src/data/products.json`, each with `id`, `name`, `description`, `price`, `period`, `tag`, `tagType`, `features`, and `icon`
-- Product/cart view toggle (products shown first), initially empty cart, add/remove actions, duplicate-add feedback, item count, and total
+- Product/cart view toggle (products shown first), initially empty cart, add/remove actions, duplicate-add feedback, item count, and separate monthly/one-time subtotals
 - React-Toastify notifications for add, duplicate add, remove, and demo checkout
 - Proceed to Checkout clears the local cart only. There is no payment processing or external checkout.
 - Skip link, semantic page regions, accessible view buttons, cart control labels, focus styles, and reduced-motion handling
